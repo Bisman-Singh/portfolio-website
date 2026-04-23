@@ -14,3 +14,5 @@ A modern, responsive developer portfolio with dark theme, smooth scroll animatio
 ## Usage
 
 Open `index.html` in any modern browser.
+
+<sub><sup>Originally developed and tested locally during learning. Later organized and pushed to GitHub for portfolio visibility.</sup></sub>
